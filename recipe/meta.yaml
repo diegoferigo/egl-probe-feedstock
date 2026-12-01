@@ -16,7 +16,7 @@ source:
 build:
   skip: true  # [win]
   script: CMAKE_POLICY_VERSION_MINIMUM=3.5 {{ PYTHON }} -m pip install . -vv --no-deps --no-build-isolation
-  number: 5
+  number: 6
 
 requirements:
   build:
